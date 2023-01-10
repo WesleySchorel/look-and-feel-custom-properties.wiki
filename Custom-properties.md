@@ -26,24 +26,36 @@ Een lijst met alle plain kleuren van de styleguide.
 
 Ik heb aangeraden gekregen om mijn custom properties de naam te geven van waar het voor dient, dus dat ik makkelijk achteraf de kleur van bepaalde componenten kan aanpassen. Een lijst met alle kleuren van componenten:
 
-```css
-  /* custom properties colors */
 
+Propertie die geld voor globable gedeeltes van de website:
+```css
   --background: #f3f3f3;
 
   --global-text: #000;
   --link-hover: #E30059;
+```
 
+Gebundelde propertie voor desktop en mobile navbar:
+```css
   --desktop-navbar: #fff;
   --mobile-navbar: #444444;
+```
 
+Een aparte gradient proppertie zodat de header gemakkelijk aangepast kan worden:
+```css
   --header-gradient: linear-gradient(332deg, rgba(185, 0, 95, 1) 0%, rgba(227, 0, 89, 1) 100%);
+```
 
+Apparte properties voor de accordion buttons:
+```css
   --accordion: #606eb3;
   ;
   --accordion-hover: #46BECD;
   --accordion-active: #46BECD;
+```
 
+Overige componenten:
+```css
   --box-gradient: linear-gradient(to right, #B9005F, #E30059);
   --box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
 
